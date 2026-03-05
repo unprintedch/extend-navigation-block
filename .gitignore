@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep build/ tracked for deployment)
+# Uncomment below if you want to exclude build from git:
+# build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.*
